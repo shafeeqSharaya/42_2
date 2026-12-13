@@ -1,0 +1,14 @@
+Moving Day
+
+HOW TO USE IT
+1. Double-click the index.html file to open it directly in any web browser (works completely offline with no internet connection).
+2. Check the live countdown at the top showing the remaining days, hours, minutes, and seconds until moving day (Sunday, January 17, 2027, at 8:00 AM).
+3. Type a task in the input field and click "Add task" (or press Enter) to add it to your moving checklist.
+4. Tick the checkbox next to any task to mark it as done and watch the progress bar and percentage update automatically, or click "Delete" to remove it.
+5. Close or refresh the browser anytime—your tasks and progress are automatically saved locally on your device.
+
+WHAT I HAD TO ASK THE AI TO FIX
+- Fixing a CSS syntax typo (- { box-sizing: border-box; } to * { box-sizing: border-box; }) so spacing and borders render properly across all screen sizes.
+- Updating the target date to exactly 5 weeks from today (Sunday, January 17, 2027, at 8:00 AM) and ensuring the countdown never resets on page reload.
+- Adjusting the color palette to a high-contrast navy and terracotta theme while keeping all styles, fonts, and scripts self-contained in a single file for offline use.
+- Optimizing the mobile layout under 480px so the 4-column timer grid, form input, and task items fit cleanly on a phone screen without horizontal scrolling.
